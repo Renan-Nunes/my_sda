@@ -17,3 +17,5 @@
 | Capa | Livro | Leitura |
 |---|---|---|
 | <img src="f8d70644-b211-45be-869e-6c578a5529ff/capa-imagem.jpg" width="70"> | **O DESENVOLVIMENTO DA PERSONALIDADE**<br>C. G. Jung | ▰▰▰▰▰▰▰▰▰▰ 100%<br>184 páginas |
+
+Os arquivos `livro.sda` são PDFs compactados sem perda. A S.D.A. devolve o original, idêntico, ao sincronizar em outro computador.
