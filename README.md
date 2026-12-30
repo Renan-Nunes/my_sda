@@ -1,6 +1,6 @@
 # Minha estante
 
-5 livros: 4 lendo, 0 para ler, 0 pausados, 1 lidos.
+4 livros: 3 lendo, 0 para ler, 0 pausados, 1 lidos.
 
 ![Calendário de leitura](leituras.svg)
 
@@ -10,7 +10,6 @@
 |---|---|---|
 | <img src="793377b9-3fed-4242-a20a-b5f348a17c75/capa-original.jpg" width="70"> | **Sandman Edição Definitiva Vol. 01**<br>Neil Gaiman | ▰▱▱▱▱▱▱▱▱▱ 12%<br>página 24 de 200 |
 | <img src="77fc242e-8f8b-41a5-8851-88a143ab3bf3/capa-imagem.jpg" width="70"> | **A SOCIEDADE DO ESPETÁCULO**<br>Guy Debord | ▰▰▱▱▱▱▱▱▱▱ 22%<br>página 38 de 169 |
-| <img src="ff290c2c-a8d7-48c2-8a2e-313dce75fb95/capa-original.jpg" width="70"> | **Meu caderno** | ▰▰▰▰▱▱▱▱▱▱ 37%<br>página 22 de 60 |
 | <img src="956d8620-f931-4196-82b5-e26582109d4c/capa-original.jpg" width="70"> | **Em busca do tempo perdido**<br>Marcel Proust | ▰▱▱▱▱▱▱▱▱▱ 5%<br>página 130 de 2803 |
 
 ## Lidos
